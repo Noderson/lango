@@ -1,0 +1,7 @@
+{
+  "name": "Lango+",
+  "description": "A comprehensive bilingual platform (Portuguese <-> Haitian Creole) for language learning with AI-powered pronunciation practice.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
